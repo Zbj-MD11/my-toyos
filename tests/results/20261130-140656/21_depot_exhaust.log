@@ -1,0 +1,17 @@
+Command: qemu-system-riscv64 -machine virt -bios none -m 128M -smp 1 -nographic -monitor none -kernel /home/ailab-os/lab5/tests/results/20261130-140656/builds/21_depot_exhaust/target/kernel/kernel-qemu.elf
+cpu 0 is booting!
+
+================================
+       Welcome to ToyOS!        
+================================
+Hello, World!
+Physical memory initialized.
+Sv39 virtual memory enabled.
+Interrupt system initialized.
+
+Starting proczero...
+[probe] allocated 256 unique cleared nodes
+panic! mmap_region_alloc: depot is empty
+qemu-system-riscv64: terminating on signal 15 from pid 3713 (python3)
+
+[check] PASS all assertions satisfied

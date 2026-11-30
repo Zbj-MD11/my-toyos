@@ -1,0 +1,159 @@
+Command: qemu-system-riscv64 -machine virt -bios none -m 128M -smp 1 -nographic -monitor none -kernel /home/ailab-os/lab5/tests/results/20261130-140656/builds/24_mmap_merge/target/kernel/kernel-qemu.elf
+cpu 0 is booting!
+
+================================
+       Welcome to ToyOS!        
+================================
+Hello, World!
+Physical memory initialized.
+Sv39 virtual memory enabled.
+Interrupt system initialized.
+
+Starting proczero...
+sys_mmap: begin = 0x0000003ffb002000, len = 12288
+
+alloced mmap_space:
+alloced mmap_region: fb002000 ~ fb005000
+level-2 pgtbl: pa = 803c3000
+.. level-1 pgtbl 0: pa = 803c0000
+.. .. level-0 pgtbl 0: pa = 803bf000
+.. .. .. physical page 1: pa = 87ffe000 flags = 91
+.. level-1 pgtbl 255: pa = 803c2000
+.. .. level-0 pgtbl 472: pa = 803be000
+.. .. .. physical page 2: pa = 87ffd000 flags = 23
+.. .. .. physical page 3: pa = 87ffc000 flags = 23
+.. .. .. physical page 4: pa = 87ffb000 flags = 23
+.. .. level-0 pgtbl 511: pa = 803c1000
+.. .. .. physical page 509: pa = 87fff000 flags = 215
+.. .. .. physical page 510: pa = 803c4000 flags = 199
+.. .. .. physical page 511: pa = 80005000 flags = 75
+
+sys_mmap: begin = 0x0000003ffb008000, len = 8192
+
+alloced mmap_space:
+alloced mmap_region: fb002000 ~ fb005000
+alloced mmap_region: fb008000 ~ fb00a000
+level-2 pgtbl: pa = 803c3000
+.. level-1 pgtbl 0: pa = 803c0000
+.. .. level-0 pgtbl 0: pa = 803bf000
+.. .. .. physical page 1: pa = 87ffe000 flags = 91
+.. level-1 pgtbl 255: pa = 803c2000
+.. .. level-0 pgtbl 472: pa = 803be000
+.. .. .. physical page 2: pa = 87ffd000 flags = 23
+.. .. .. physical page 3: pa = 87ffc000 flags = 23
+.. .. .. physical page 4: pa = 87ffb000 flags = 23
+.. .. .. physical page 8: pa = 87ffa000 flags = 23
+.. .. .. physical page 9: pa = 87ff9000 flags = 23
+.. .. level-0 pgtbl 511: pa = 803c1000
+.. .. .. physical page 509: pa = 87fff000 flags = 215
+.. .. .. physical page 510: pa = 803c4000 flags = 199
+.. .. .. physical page 511: pa = 80005000 flags = 75
+
+sys_mmap: begin = 0x0000003ffb000000, len = 8192
+
+alloced mmap_space:
+alloced mmap_region: fb000000 ~ fb005000
+alloced mmap_region: fb008000 ~ fb00a000
+level-2 pgtbl: pa = 803c3000
+.. level-1 pgtbl 0: pa = 803c0000
+.. .. level-0 pgtbl 0: pa = 803bf000
+.. .. .. physical page 1: pa = 87ffe000 flags = 91
+.. level-1 pgtbl 255: pa = 803c2000
+.. .. level-0 pgtbl 472: pa = 803be000
+.. .. .. physical page 0: pa = 87ff8000 flags = 23
+.. .. .. physical page 1: pa = 87ff7000 flags = 23
+.. .. .. physical page 2: pa = 87ffd000 flags = 23
+.. .. .. physical page 3: pa = 87ffc000 flags = 23
+.. .. .. physical page 4: pa = 87ffb000 flags = 23
+.. .. .. physical page 8: pa = 87ffa000 flags = 23
+.. .. .. physical page 9: pa = 87ff9000 flags = 23
+.. .. level-0 pgtbl 511: pa = 803c1000
+.. .. .. physical page 509: pa = 87fff000 flags = 215
+.. .. .. physical page 510: pa = 803c4000 flags = 199
+.. .. .. physical page 511: pa = 80005000 flags = 75
+
+sys_mmap: begin = 0x0000003ffb00a000, len = 4096
+
+alloced mmap_space:
+alloced mmap_region: fb000000 ~ fb005000
+alloced mmap_region: fb008000 ~ fb00b000
+level-2 pgtbl: pa = 803c3000
+.. level-1 pgtbl 0: pa = 803c0000
+.. .. level-0 pgtbl 0: pa = 803bf000
+.. .. .. physical page 1: pa = 87ffe000 flags = 91
+.. level-1 pgtbl 255: pa = 803c2000
+.. .. level-0 pgtbl 472: pa = 803be000
+.. .. .. physical page 0: pa = 87ff8000 flags = 23
+.. .. .. physical page 1: pa = 87ff7000 flags = 23
+.. .. .. physical page 2: pa = 87ffd000 flags = 23
+.. .. .. physical page 3: pa = 87ffc000 flags = 23
+.. .. .. physical page 4: pa = 87ffb000 flags = 23
+.. .. .. physical page 8: pa = 87ffa000 flags = 23
+.. .. .. physical page 9: pa = 87ff9000 flags = 23
+.. .. .. physical page 10: pa = 87ff6000 flags = 23
+.. .. level-0 pgtbl 511: pa = 803c1000
+.. .. .. physical page 509: pa = 87fff000 flags = 215
+.. .. .. physical page 510: pa = 803c4000 flags = 199
+.. .. .. physical page 511: pa = 80005000 flags = 75
+
+sys_mmap: begin = 0x0000003ffb005000, len = 12288
+
+alloced mmap_space:
+alloced mmap_region: fb000000 ~ fb00b000
+level-2 pgtbl: pa = 803c3000
+.. level-1 pgtbl 0: pa = 803c0000
+.. .. level-0 pgtbl 0: pa = 803bf000
+.. .. .. physical page 1: pa = 87ffe000 flags = 91
+.. level-1 pgtbl 255: pa = 803c2000
+.. .. level-0 pgtbl 472: pa = 803be000
+.. .. .. physical page 0: pa = 87ff8000 flags = 23
+.. .. .. physical page 1: pa = 87ff7000 flags = 23
+.. .. .. physical page 2: pa = 87ffd000 flags = 23
+.. .. .. physical page 3: pa = 87ffc000 flags = 23
+.. .. .. physical page 4: pa = 87ffb000 flags = 23
+.. .. .. physical page 5: pa = 87ff5000 flags = 23
+.. .. .. physical page 6: pa = 87ff4000 flags = 23
+.. .. .. physical page 7: pa = 87ff3000 flags = 23
+.. .. .. physical page 8: pa = 87ffa000 flags = 23
+.. .. .. physical page 9: pa = 87ff9000 flags = 23
+.. .. .. physical page 10: pa = 87ff6000 flags = 23
+.. .. level-0 pgtbl 511: pa = 803c1000
+.. .. .. physical page 509: pa = 87fff000 flags = 215
+.. .. .. physical page 510: pa = 803c4000 flags = 199
+.. .. .. physical page 511: pa = 80005000 flags = 75
+
+sys_mmap: begin = 0x0000003ffaffe000, len = 8192
+
+alloced mmap_space:
+alloced mmap_region: faffe000 ~ fb00b000
+level-2 pgtbl: pa = 803c3000
+.. level-1 pgtbl 0: pa = 803c0000
+.. .. level-0 pgtbl 0: pa = 803bf000
+.. .. .. physical page 1: pa = 87ffe000 flags = 91
+.. level-1 pgtbl 255: pa = 803c2000
+.. .. level-0 pgtbl 471: pa = 803bd000
+.. .. .. physical page 510: pa = 87ff2000 flags = 23
+.. .. .. physical page 511: pa = 87ff1000 flags = 23
+.. .. level-0 pgtbl 472: pa = 803be000
+.. .. .. physical page 0: pa = 87ff8000 flags = 23
+.. .. .. physical page 1: pa = 87ff7000 flags = 23
+.. .. .. physical page 2: pa = 87ffd000 flags = 23
+.. .. .. physical page 3: pa = 87ffc000 flags = 23
+.. .. .. physical page 4: pa = 87ffb000 flags = 23
+.. .. .. physical page 5: pa = 87ff5000 flags = 23
+.. .. .. physical page 6: pa = 87ff4000 flags = 23
+.. .. .. physical page 7: pa = 87ff3000 flags = 23
+.. .. .. physical page 8: pa = 87ffa000 flags = 23
+.. .. .. physical page 9: pa = 87ff9000 flags = 23
+.. .. .. physical page 10: pa = 87ff6000 flags = 23
+.. .. level-0 pgtbl 511: pa = 803c1000
+.. .. .. physical page 509: pa = 87fff000 flags = 215
+.. .. .. physical page 510: pa = 803c4000 flags = 199
+.. .. .. physical page 511: pa = 80005000 flags = 75
+
+[probe] user completion argument=0
+[probe] exact region list and depot count OK
+[lab5] PASS case=24
+qemu-system-riscv64: terminating on signal 15 from pid 3713 (python3)
+
+[check] PASS all assertions satisfied

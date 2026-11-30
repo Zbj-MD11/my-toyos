@@ -1,0 +1,23 @@
+Command: qemu-system-riscv64 -machine virt -bios none -m 128M -smp 1 -nographic -monitor none -kernel /home/ailab-os/lab5/tests/results/20261130-140656/builds/12_heap_shrink/target/kernel/kernel-qemu.elf
+cpu 0 is booting!
+
+================================
+       Welcome to ToyOS!        
+================================
+Hello, World!
+Physical memory initialized.
+Sv39 virtual memory enabled.
+Interrupt system initialized.
+
+Starting proczero...
+sys_brk: query heap_top = 0x0000000000002000
+sys_brk: heap_top 0x0000000000002000 -> 0x0000000000006000
+sys_brk: heap_top 0x0000000000006000 -> 0x0000000000003001
+sys_brk: heap_top 0x0000000000003001 -> 0x0000000000002001
+sys_brk: heap_top 0x0000000000002001 -> 0x0000000000002000
+[probe] user completion argument=0
+[probe] shrunk heap mappings absent
+[lab5] PASS case=12
+qemu-system-riscv64: terminating on signal 15 from pid 3713 (python3)
+
+[check] PASS all assertions satisfied

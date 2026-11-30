@@ -1,0 +1,7 @@
+Command: qemu-system-riscv64 -machine virt -bios none -m 128M -smp 2 -nographic -monitor none -kernel /home/ailab-os/lab5/tests/results/20261130-140656/builds/23_depot_smp/target/kernel/kernel-qemu.elf
+[probe] two harts allocated 256 unique nodes
+[probe] two-hart depot count restored
+[lab5] PASS case=23
+qemu-system-riscv64: terminating on signal 15 from pid 3713 (python3)
+
+[check] PASS all assertions satisfied
